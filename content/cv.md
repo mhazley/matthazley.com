@@ -40,7 +40,7 @@ PCB Design (Altium), Soldering Iron, Oscilloscope, Logic Analyser
 ## Occupation History
 
 ### Sensoteq
-**May 2025-November 2026:**
+**May 2025 - Nov 2026:**
 _Principal Firmware Engineer_, Belfast
 
 At Sensoteq, I lead the architecture and development of a new embedded Linux platform for a high-speed data acquisition device and IoT gateway.
@@ -56,11 +56,11 @@ Across both hardware and firmware disciplines, I have introduced Scrum practices
 to contribute hands-on across the full embedded stack. I have also driven improved documentation and specification practices.
 
 ### Dyson
-**November 2023-November 2024:**
+**Nov 2023 - Nov 2024:**
 _Principal Embedded Connectivity Engineer_, Bristol  
-**November 2021-November 2023:**
+**Nov 2021 - Nov 2023:**
 _Associate Principal Embedded Connectivity Engineer_, Bristol  
-**April 2017-November 2021:**
+**Apr 2017 - Nov 2021:**
 _Senior Embedded Connectivity Engineer_, Bristol  
 
 At Dyson, I led the development of IoT products from concept to prototype, leveraging BLE, Wi-Fi, and Mesh/Cellular technologies
@@ -78,7 +78,7 @@ firmware, mobile, and cloud components. I researched and implemented prototypes 
 
 I also managed and mentored a team of five engineers and was a key figure in advancing the company's connected product strategy.
 
-**Sept 2016-April 2017:**
+**Sept 2016 - Apr 2017:**
 _Advanced Firmware Engineer_, Malmesbury
 
 As an Advanced Engineer on Dyson's robotics platform team, I developed a robust, scalable platform using C on ARM MCUs with μC/RTOS.
@@ -89,7 +89,7 @@ I also created widely-adopted peripheral emulators in Python/PyQT that streamlin
 embedded teams.
 
 ### Brewbot
-**July 2015-July 2016:**
+**Jul 2015 - Jul 2016:**
 _Firmware Lead_, Belfast
 
 As Firmware Team Lead and sole Firmware Architect at Brewbot, I led a team of three engineers to develop an IoT-enabled automated brewing
@@ -99,7 +99,7 @@ and Docker, managed the team using SCRUM methods, and operated our 200L pilot br
 feedback.
 
 ### Sensata
-**2014-2015:**
+**May 2014 - Jul 2015:**
 _Firmware Engineer_, Belfast
 
 As part of the Automotive Innovation Team at Sensata, I developed RF-based fluid level sensing technologies for a new Audi platform. Working
@@ -109,7 +109,7 @@ this small, agile team environment, I regularly presented technical decisions to
 concepts to diverse stakeholders.
 
 ### NYSE Euronext
-**2013-2014:**
+**Apr 2013 - May 2014:**
 _Platform Software Engineer_, Belfast
 
 At NYSE Euronext's Platform Team, I developed and maintained Data Fabric, a high-performance, low-latency middleware platform for financial data
@@ -118,7 +118,7 @@ multi-threaded system. I managed the Data Fabric Lab, providing customer support
 and streamline processes across development, QA, and support teams.
 
 ### Schrader Electronics
-**2009-2013**
+**Aug 2009 - Apr 2013**
 _Embedded Software Engineer_, Belfast
 
 As a Firmware Engineer in Schrader Electronics' New Products Group, I designed and developed firmware for industrial sensing solutions. Working with
