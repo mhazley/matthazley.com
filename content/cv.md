@@ -18,7 +18,7 @@ __Queen's University, Belfast__
 C, C++, Python, Go
 
 **Technologies & Frameworks:**
-Wi-Fi, Bluetooth Low Energy, M2M (MQTT/CoAP/REST), CBOR, Protobuf, Protocol Design & Implementation, UART/SPI/I2C,
+Wi-Fi, Bluetooth Low Energy (BLE), M2M (MQTT/CoAP/REST), CBOR, Protobuf, Protocol Design & Implementation, UART/SPI/I2C,
 TCP/IP, LTE-M, Mesh Technologies (Thread, Bluetooth Mesh), Smart-Home (HomeKit, Matter), Multi-Threaded Design, LVGL,
 DBus, Yocto, Zephyr, FreeRTOS, TPMs & Secure Elements
 
@@ -40,7 +40,7 @@ PCB Design (Altium), Soldering Iron, Oscilloscope, Logic Analyser
 ## Occupation History
 
 ### Sensoteq
-**2025-Present:**
+**May 2025-November 2026:**
 _Principal Firmware Engineer_, Belfast
 
 At Sensoteq, I lead the architecture and development of a new embedded Linux platform for a high-speed data acquisition device and IoT gateway.
@@ -56,11 +56,11 @@ Across both hardware and firmware disciplines, I have introduced Scrum practices
 to contribute hands-on across the full embedded stack. I have also driven improved documentation and specification practices.
 
 ### Dyson
-**2023-2024:**
+**November 2023-November 2024:**
 _Principal Embedded Connectivity Engineer_, Bristol  
-**2021-2023:**
+**November 2021-November 2023:**
 _Associate Principal Embedded Connectivity Engineer_, Bristol  
-**2017-2021:**
+**April 2017-November 2021:**
 _Senior Embedded Connectivity Engineer_, Bristol  
 
 At Dyson, I led the development of IoT products from concept to prototype, leveraging BLE, Wi-Fi, and Mesh/Cellular technologies
@@ -78,7 +78,7 @@ firmware, mobile, and cloud components. I researched and implemented prototypes 
 
 I also managed and mentored a team of five engineers and was a key figure in advancing the company's connected product strategy.
 
-**2016-2017:**
+**Sept 2016-April 2017:**
 _Advanced Firmware Engineer_, Malmesbury
 
 As an Advanced Engineer on Dyson's robotics platform team, I developed a robust, scalable platform using C on ARM MCUs with μC/RTOS.
@@ -89,7 +89,7 @@ I also created widely-adopted peripheral emulators in Python/PyQT that streamlin
 embedded teams.
 
 ### Brewbot
-**2015-2016:**
+**July 2015-July 2016:**
 _Firmware Lead_, Belfast
 
 As Firmware Team Lead and sole Firmware Architect at Brewbot, I led a team of three engineers to develop an IoT-enabled automated brewing
