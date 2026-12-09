@@ -43,7 +43,7 @@ PCB Design (Altium), Soldering Iron, Oscilloscope, Logic Analyser
 **May 2025 - Nov 2026:**
 _Principal Firmware Engineer_, Belfast
 
-At Sensoteq, I lead the architecture and development of a new embedded Linux platform for a high-speed data acquisition device and IoT gateway.
+At Sensoteq, I led the architecture and development of a new embedded Linux platform for a high-speed data acquisition device and IoT gateway.
 Built on Yocto, it uses RAUC and opkg for modular OS and software updates, and Tailscale for secure remote access to devices in the field.
 The software follows a component-based architecture in Go, Rust and C++, driving proprietary and off-the-shelf peripherals over SPI, I2C and USB.
 Connectivity spans Bluetooth, Wi-Fi, Ethernet and cellular, with MQTT and HTTPS for cloud communication and Cap'n Proto for messaging between systems and components.
