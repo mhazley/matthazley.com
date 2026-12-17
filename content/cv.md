@@ -44,16 +44,17 @@ PCB Design (Altium), Soldering Iron, Oscilloscope, Logic Analyser
 _Principal Firmware Engineer_, Belfast
 
 At Sensoteq, I led the architecture and development of a new embedded Linux platform for a high-speed data acquisition device and IoT gateway.
-Built on Yocto, it uses RAUC and opkg for modular OS and software updates, and Tailscale for secure remote access to devices in the field.
-The software follows a component-based architecture in Go, Rust and C++, driving proprietary and off-the-shelf peripherals over SPI, I2C and USB.
-Connectivity spans Bluetooth, Wi-Fi, Ethernet and cellular, with MQTT and HTTPS for cloud communication and Cap'n Proto for messaging between systems and components.
-I also wrote most of the bare-metal C firmware for the device's proprietary peripherals. MCU firmware, OS images and application software are all deployed automatically through CI.
+Built on Yocto, it used RAUC and opkg for modular OS and software updates, and Tailscale for secure remote access to devices in the field.
+The software followed a component-based architecture in Go, Rust and C++, driving proprietary and off-the-shelf peripherals over SPI, I2C and USB.
+Connectivity spanned Bluetooth, Wi-Fi, Ethernet and cellular, with MQTT and HTTPS for cloud communication and protobuf for messaging between systems and components.
 
-I also drove the migration of the company's sensor platform from the nRF5 SDK to the Zephyr-based nRF Connect SDK, and developed prototype firmware
+As part of the new device, I also wrote the bare-metal C firmware for the device's high-speed data aquisition peripheral.
+
+I drove the migration of the company's core sensor platform from the nRF5 SDK to the Zephyr-based nRF Connect SDK, and developed prototype firmware
 for novel features and research initiatives.
 
-Across both hardware and firmware disciplines, I have introduced Scrum practices to improve delivery cadence and team coordination, while continuing
-to contribute hands-on across the full embedded stack. I have also driven improved documentation and specification practices.
+Across both hardware and firmware disciplines, I introduced Scrum practices to improve delivery cadence and team coordination, while continuing
+to contribute hands-on across the full embedded stack. I also drove improved documentation and specification practices.
 
 ### Dyson
 **Nov 2023 - Nov 2024:**
@@ -61,22 +62,18 @@ _Principal Embedded Connectivity Engineer_, Bristol
 **Nov 2021 - Nov 2023:**
 _Associate Principal Embedded Connectivity Engineer_, Bristol  
 **Apr 2017 - Nov 2021:**
-_Senior Embedded Connectivity Engineer_, Bristol  
+_Senior Embedded Connectivity Engineer_, Bristol
 
-At Dyson, I led the development of IoT products from concept to prototype, leveraging BLE, Wi-Fi, and Mesh/Cellular technologies
-across C, C++, Python, and Go platforms. I specialised in M2M/IoT protocols such as BLE, MQTT, and CoAP, architecting embedded
-solutions that interfaced with cloud services and mobile apps, and designed custom PCBs for specialised devices.
+At Dyson, I developed firmware for new Bluetooth, Wi-Fi and mesh connectivity products on Qualcomm, Nordic, ESP32 and TI MCUs, writing in C and C++ on Zephyr
+and FreeRTOS. I designed embedded connectivity stacks that talked to cloud services and mobile apps over BLE and MQTT, and designed custom PCBs for specialised devices.
+My last project was leading the team that ported Dyson's connectivity stack to an early-access ESP32-C5 using ESP-IDF and FreeRTOS.
 
-I was a key figure in shaping Dyson's Smart Home Strategy with Matter and I served as a Matter expert and a CSA ambassador.
-I co-chaired the Air Quality Tiger Team in the Matter Working Group with Bosch, and contributed to the Matter v1.2-1.4 standards, where I introduced
-the Air Purifier and Air Quality Sensor specifications and contributed significantly to the Robot Vacuum Cleaner specification.
-These specification additions allowed Dyson devices to be connected into any Smart Home Network that supported Matter and I worked closely
-with Apple, Google, Amazon and Samsung to ensure these devices were supported on their platforms.
+I also represented Dyson in the Matter Working Group. There I co-chaired the Air Quality Tiger Team with Bosch, introduced the Air Purifier and Air Quality Sensor specifications,
+and contributed to the Robot Vacuum Cleaner specification. These specification additions allowed Dyson devices to be connected into any Smart Home Network that supported Matter and
+I worked closely with Apple, Google, Amazon and Samsung to ensure these devices were supported on their platforms.
 
-I also operated as a Tech Lead and Product Owner for multi-disciplinary teams, where I oversaw end-to-end feature development including
-firmware, mobile, and cloud components. I researched and implemented prototypes on emerging technologies including Thread, LPWAN, and Matter.
-
-I also managed and mentored a team of five engineers and was a key figure in advancing the company's connected product strategy.
+I also operated as a Tech Lead and Product Owner, leading multi-disciplinary teams across firmware, mobile and cloud, building prototypes on emerging technologies such as Thread and
+LPWAN, and managing and mentored a team of five engineers.
 
 **Sept 2016 - Apr 2017:**
 _Advanced Firmware Engineer_, Malmesbury
